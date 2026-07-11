@@ -1,0 +1,27 @@
+{
+  "name": "ai-qa-portfolio",
+  "version": "1.0.0",
+  "description": "AI-augmented QA automation portfolio project - Playwright + Claude API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "ai:generate-tests": "tsx ai-helpers/generateTests.ts",
+    "ai:generate-data": "tsx ai-helpers/generateTestData.ts",
+    "ai:analyze-failures": "tsx ai-helpers/analyzeFailures.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "openai": "^4.68.0",
+    "dotenv": "^16.4.5"
+  }
+}
